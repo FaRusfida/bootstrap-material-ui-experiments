@@ -1,0 +1,42 @@
+/* Card hover effect - lift + shadow + slight scale */
+.card {
+  transition: all 0.3s ease;
+  border: none;                    /* Remove default border for cleaner look */
+  border-radius: 12px;             /* Softer rounded corners */
+  overflow: hidden;                /* Keeps image rounded too */
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.03);  /* Lift up + tiny zoom */
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15) !important;  /* Deeper shadow on hover */
+}
+
+/* Heading style - elegant and nature-themed */
+h1.text-center {
+  font-family: 'Georgia', serif;   /* Or any elegant font you like */
+  font-weight: 700;
+  color: #2c5e3f;                  /* Deep forest green */
+  letter-spacing: 2px;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Button hover - Bootstrap primary with extra glow */
+.btn-primary {
+  background: linear-gradient(135deg, #4CAF50, #2E7D32);  /* Nature gradient */
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(76, 175, 80, 0.4);  /* Green glow */
+}
+
+/* Caption (if you add it under image) */
+.card-img-top + .caption {
+  background: rgba(0,0,0,0.4);
+  color: white;
+  padding: 8px;
+  font-size: 0.9rem;
+  text-align: center;
+}

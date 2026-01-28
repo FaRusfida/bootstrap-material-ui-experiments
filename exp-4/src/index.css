@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: #212529;
+  line-height: 1.6;
+}
+
+/* Section gradients – light blue to white */
+.hero-section {
+  background: linear-gradient(180deg, #e3f2fd 0%, #f8f9fa 60%, #fff 100%);
+}
+
+.why-section {
+  background: linear-gradient(180deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.features-section {
+  background: linear-gradient(180deg, #e3f2fd 0%, #f8f9fa 80%);
+}
+
+.pricing-section {
+  background: linear-gradient(180deg, #e3f2fd 0%, #fff 100%);
+}
+
+.about-section {
+  background: linear-gradient(180deg, #e3f2fd 0%, #f8f9fa 100%);
+}
+
+/* Navbar – keep Bootstrap primary; add shadow only */
+.navbar {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* Feature cards */
+.feature-card {
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1) !important;
+}
+
+.icon-wrapper {
+  width: 56px;
+  height: 56px;
+  background: rgba(13, 110, 253, 0.1);
+}
+
+/* Pricing cards */
+.pricing-card {
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pricing-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Headings */
+.display-4,
+.display-5,
+.display-6 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* 404 / error pages */
+.min-vh-50 {
+  min-height: 50vh;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .display-4 {
+    font-size: 2rem;
+  }
+  .display-5,
+  .display-6 {
+    font-size: 1.75rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .display-4 {
+    font-size: 1.6rem;
+  }
+  body {
+    font-size: 15px;
+  }
+}
